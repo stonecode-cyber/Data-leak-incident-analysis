@@ -1,4 +1,5 @@
-# Data-leak-incident-analysis
+Data Leak Incident Analysis
+
 Overview
 
 This project analyzes a simulated data leak incident involving the accidental exposure of confidential product information, customer analytics, and unreleased promotional materials. Using the NIST Cybersecurity Framework (CSF) and NIST SP 800-53 security controls, this analysis identifies the root causes of the breach and provides actionable remediation strategies centered on the principle of Least Privilege.
